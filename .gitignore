@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Vector DB binaries (regenerated via create_vectordb.py)
+database/*.faiss
+database/*.pkl
+Evaluation/database/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
